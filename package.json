@@ -2,12 +2,16 @@
   "name": "ozcart-playwright-tests",
   "version": "1.0.0",
   "main": "index.js",
- "scripts": {
-  "test": "playwright test",
-  "test:smoke": "playwright test --grep @smoke",
-  "test:regression": "playwright test --grep @regression",
-  "test:headed": "playwright test --headed",
-  "test:debug": "playwright test --debug",
-  "report": "playwright show-report"
-}
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
 }
