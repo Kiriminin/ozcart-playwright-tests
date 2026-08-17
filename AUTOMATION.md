@@ -122,3 +122,4 @@ For the Medium variation with 4 items available, the cart accepts and keeps quan
 
 **Automation handling:**  
 AUTO-06 keeps the correct business assertion and is marked with Playwright `test.fail()` as an expected failure caused by a known application defect. The assertion is not weakened simply to make the test pass.
+- AUTO-06 showed intermittent behavior in Firefox during full-suite execution. In one run, the cart quantity input did not become available within the 30-second test timeout after the product was added and the cart was opened. Re-running the same test without code changes completed successfully. This is treated as a potentially flaky interaction with the shared third-party demo environment. No fixed delays or excessive retries were added to hide the behavior.
